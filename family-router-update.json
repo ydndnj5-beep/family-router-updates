@@ -1,1 +1,1 @@
-{"versionCode":92,"versionName":"0.31.22","apkUrl":"https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Family-Router.apk.b64","notes":"إعادة تنسيق عرض الخدمات: أقسام منفصلة بعناوين كبيرة وأيقونات وبطاقات واسعة وتغذية بصرية"}
+{"versionCode": 93, "versionName": "0.31.23", "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Family-Router.apk.b64", "notes": "كسر كاش التحديث في كل نسخة: باراميتر وقت وno-cache و3 محاولات وأعلى versionCode عشان النسخة تظهر على طول"}
