@@ -1,9 +1,9 @@
 {
   "app": "بورد الحل",
-  "versionCode": 2,
-  "versionName": "0.2.0",
-  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.2.0.apk.b64",
-  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.2.0.apk.b64",
-  "sha256": "1b2223b11029716a36e46b308812c616632c13dc3c412b3f6183fd7b3214e581",
-  "notes": "تحديث داخلي + ضبط اتجاه الأسئلة يمين لشمال"
+  "versionCode": 3,
+  "versionName": "0.3.0",
+  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.0.apk.b64",
+  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.0.apk.b64",
+  "sha256": "34e0d899a6629504529a4479a03bab6711890227a9cc4dcaf173dcbe32297f2a",
+  "notes": "المصفوفات بتتكتب طبيعي صفوف فوق بعض جوه قوسين كبار"
 }
