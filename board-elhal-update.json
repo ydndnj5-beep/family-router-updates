@@ -1,9 +1,9 @@
 {
   "app": "بورد الحل",
-  "versionCode": 3,
-  "versionName": "0.3.0",
-  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.0.apk.b64",
-  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.0.apk.b64",
-  "sha256": "34e0d899a6629504529a4479a03bab6711890227a9cc4dcaf173dcbe32297f2a",
-  "notes": "المصفوفات بتتكتب طبيعي صفوف فوق بعض جوه قوسين كبار"
+  "versionCode": 4,
+  "versionName": "0.3.1",
+  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.1.apk.b64",
+  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.1.apk.b64",
+  "sha256": "ba5630c96d54edeedab68baa586c7d342b531aafa2f4e57047b9208348e293d1",
+  "notes": "بحث أسرع عن التحديث من مصدرين في نفس الوقت"
 }
