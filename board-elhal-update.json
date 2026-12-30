@@ -1,9 +1,9 @@
 {
   "app": "بورد الحل",
-  "versionCode": 6,
-  "versionName": "0.3.3",
-  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.3.apk.b64",
-  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.3.apk.b64",
-  "sha256": "06026b61c427117a296797e286c82846c822541b8597882740c6ee1f2f2a12e6",
-  "notes": "ابعت محاولتي بيبعت كل الأسئلة اللي حلتها أو كتبت فيها، صور ونص"
+  "versionCode": 7,
+  "versionName": "0.3.4",
+  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.4.apk.b64",
+  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.4.apk.b64",
+  "sha256": "ca00b2f20b0703ca52fc52c95b3f7ff0b2ceadb425f7ac5500a7083660f29e1d",
+  "notes": "ابعت محاولتي بيبعت كل الأسئلة تلقائياً على طول"
 }
