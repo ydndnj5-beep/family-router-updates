@@ -1,9 +1,9 @@
 {
   "app": "بورد الحل",
-  "versionCode": 4,
-  "versionName": "0.3.1",
-  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.1.apk.b64",
-  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.1.apk.b64",
-  "sha256": "ba5630c96d54edeedab68baa586c7d342b531aafa2f4e57047b9208348e293d1",
-  "notes": "بحث أسرع عن التحديث من مصدرين في نفس الوقت"
+  "versionCode": 5,
+  "versionName": "0.3.2",
+  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.2.apk.b64",
+  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.2.apk.b64",
+  "sha256": "88d77658ceb1cec6322d81ec54fba99da754761e2b684f3ba3abfc58535dee80",
+  "notes": "النقطة بتثبت على البورد والكتابة أنعم"
 }
