@@ -1,9 +1,9 @@
 {
   "app": "بورد الحل",
-  "versionCode": 9,
-  "versionName": "0.3.6",
-  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.6.apk.b64",
-  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.6.apk.b64",
-  "sha256": "7e3e1b75f98ff3625aa0be6885662748cbb6b27e5c2d5e733242c1ec453ebe49",
-  "notes": "إصلاح اتجاه الأرقام العشرية والمعادلات في الأسئلة والاختيارات والشرح"
+  "versionCode": 10,
+  "versionName": "0.3.7",
+  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.7.apk.b64",
+  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.7.apk.b64",
+  "sha256": "959e782907e347d7d13c64e9ac55a7b382d8a1136c3d475352da2f156d9a555e",
+  "notes": "حفظ تلقائي دائم للإجابات والكتابة والنتيجة والموضع، وتنبيه قبل رفرش الأسئلة لو فيه إجابات محفوظة هتتمسح"
 }
