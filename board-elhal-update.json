@@ -1,9 +1,9 @@
 {
   "app": "بورد الحل",
-  "versionCode": 7,
-  "versionName": "0.3.4",
-  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.4.apk.b64",
-  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.4.apk.b64",
-  "sha256": "ca00b2f20b0703ca52fc52c95b3f7ff0b2ceadb425f7ac5500a7083660f29e1d",
-  "notes": "ابعت محاولتي بيبعت كل الأسئلة تلقائياً على طول"
+  "versionCode": 8,
+  "versionName": "0.3.5",
+  "apkBase64Url": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.5.apk.b64",
+  "apkUrl": "https://raw.githubusercontent.com/ydndnj5-beep/family-router-updates/main/Board-Elhal-v0.3.5.apk.b64",
+  "sha256": "d3ef07d60c7a9458c443822086a583cf9fdf06ef86cc82b892f187f514f99e0c",
+  "notes": "رفرش الأسئلة بيجيب الجديد ويمسح القديم وإجاباته، وابعت محاولتي بيبعت كل الأسئلة تلقائياً"
 }
